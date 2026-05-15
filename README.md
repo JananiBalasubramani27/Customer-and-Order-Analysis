@@ -44,5 +44,3 @@ The dataset consists of monthly sales tables and customer information:
 ## 🚀 Tools Used
 - SQL  
 
-## 📌 Author
-Janani Bala
